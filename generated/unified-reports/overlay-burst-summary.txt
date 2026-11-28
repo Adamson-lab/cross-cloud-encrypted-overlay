@@ -1,0 +1,16 @@
+CROSS-CLOUD ENCRYPTED OVERLAY (WIREGUARD/IPSEC) FOR BURSTS — EXECUTION SUMMARY
+==============================================================================
+[PASS] ov-hyb-ai-007 (hybrid-burst-fabric/CHACHA20_POLY1305) aws-us-east-1->gcp-us-east1 mtu=1420B burst=51.2/45.0Gbps rtt=10.9/20.0ms
+[PASS] ov-hyb-apac-009 (hybrid-burst-fabric/CHACHA20_POLY1305) aws-ap-southeast-1->gcp-asia-southeast1 mtu=1380B burst=18.9/16.0Gbps rtt=9.2/19.0ms
+[PASS] ov-hyb-emea-008 (hybrid-burst-fabric/AES_256_GCM_256) azure-westeurope->gcp-europe-west4 mtu=1426B burst=34.0/30.0Gbps rtt=8.6/18.0ms
+[PASS] ov-ipsec-dr-005 (ipsec-esp-tunnel/AES_256_GCM_256) gcp-asia-northeast1->aws-ap-northeast-1 mtu=1426B burst=20.5/18.0Gbps rtt=13.7/24.0ms
+[PASS] ov-ipsec-ha-004 (ipsec-esp-tunnel/AES_256_GCM_256) aws-us-west-2->azure-westus2 mtu=1426B burst=33.1/30.0Gbps rtt=9.6/18.0ms
+[PASS] ov-ipsec-stg-006 (ipsec-esp-tunnel/AES_128_GCM_128) oci-uk-london-1->azure-uksouth mtu=1426B burst=12.1/10.0Gbps rtt=7.4/16.0ms
+[PASS] ov-key-dev-012 (key-rotation-quorum/CHACHA20_POLY1305) gcp-us-west1->aws-us-west-1 mtu=1420B burst=6.7/5.0Gbps rtt=8.1/18.0ms
+[PASS] ov-key-esp-011 (key-rotation-quorum/AES_256_GCM_256) azure-eastus->aws-us-east-2 mtu=1426B burst=27.9/25.0Gbps rtt=12.1/22.0ms
+[PASS] ov-key-wg-010 (key-rotation-quorum/CHACHA20_POLY1305) aws-eu-central-1->gcp-europe-west3 mtu=1420B burst=22.4/20.0Gbps rtt=6.8/15.0ms
+[PASS] ov-wg-etl-002 (wireguard-overlay/NOISE_IK_CHACHA20) aws-eu-west-1->azure-northeurope mtu=1420B burst=22.8/20.0Gbps rtt=11.5/22.0ms
+[PASS] ov-wg-gpu-001 (wireguard-overlay/CHACHA20_POLY1305) aws-us-east-1->gcp-us-central1 mtu=1420B burst=28.6/25.0Gbps rtt=14.2/25.0ms
+[PASS] ov-wg-str-003 (wireguard-overlay/CHACHA20_POLY1305) gcp-europe-west1->oci-eu-frankfurt-1 mtu=1380B burst=17.4/15.0Gbps rtt=10.8/20.0ms
+------------------------------------------------------------------------------
+TOTAL=12 PASS=12 FAIL=0

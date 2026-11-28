@@ -1,0 +1,3 @@
+flowchart LR
+    Sink["overlay-evidence-sink"] --> Ret["retention_days >= 90 (365)"]
+    Ret --> Imm["immutable_log = true"]

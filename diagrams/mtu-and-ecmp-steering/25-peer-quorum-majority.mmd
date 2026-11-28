@@ -1,0 +1,4 @@
+flowchart LR
+    Q["quorum_peers_online"] --> Gate{"GE (peer_count // 2) + 1?"}
+    Gate -->|Yes| Pass["Quorum Healthy"]
+    Gate -->|No| Fail["Quorum Degraded"]

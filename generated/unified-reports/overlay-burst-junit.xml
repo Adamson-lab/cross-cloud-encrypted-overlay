@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cross-cloud-encrypted-overlay" tests="12" failures="0" errors="0">
+  <testcase classname="hybrid-burst-fabric" name="ov-hyb-ai-007" time="0.0109"/>
+  <testcase classname="hybrid-burst-fabric" name="ov-hyb-apac-009" time="0.0092"/>
+  <testcase classname="hybrid-burst-fabric" name="ov-hyb-emea-008" time="0.0086"/>
+  <testcase classname="ipsec-esp-tunnel" name="ov-ipsec-dr-005" time="0.0137"/>
+  <testcase classname="ipsec-esp-tunnel" name="ov-ipsec-ha-004" time="0.0096"/>
+  <testcase classname="ipsec-esp-tunnel" name="ov-ipsec-stg-006" time="0.0074"/>
+  <testcase classname="key-rotation-quorum" name="ov-key-dev-012" time="0.0081"/>
+  <testcase classname="key-rotation-quorum" name="ov-key-esp-011" time="0.0121"/>
+  <testcase classname="key-rotation-quorum" name="ov-key-wg-010" time="0.0068"/>
+  <testcase classname="wireguard-overlay" name="ov-wg-etl-002" time="0.0115"/>
+  <testcase classname="wireguard-overlay" name="ov-wg-gpu-001" time="0.0142"/>
+  <testcase classname="wireguard-overlay" name="ov-wg-str-003" time="0.0108"/>
+</testsuite>

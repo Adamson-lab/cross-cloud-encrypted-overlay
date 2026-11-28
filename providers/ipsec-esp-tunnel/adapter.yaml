@@ -1,0 +1,4 @@
+provider_id: ipsec-esp-tunnel
+overlay_engine: IPSEC_IKEV2_ESP_GCM_HA_GATEWAY
+default_overhead_bytes: 74
+enforces_quorum: true

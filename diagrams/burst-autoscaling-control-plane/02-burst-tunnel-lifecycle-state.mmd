@@ -1,0 +1,10 @@
+stateDiagram-v2
+    [*] --> StandbyTunnel
+    StandbyTunnel --> KeyHandshake : Burst Capacity Requested
+    KeyHandshake --> BurstActive : MTU, Gbps, RTT & Quorum OK
+    BurstActive --> RekeyRotation : Rekey Interval Reached
+    RekeyRotation --> BurstActive : Ephemeral Key Committed
+    BurstActive --> DegradedFailover : RTT or Peer Quorum Breach
+    DegradedFailover --> BurstActive : Quorum Restored
+    BurstActive --> DrainingTunnel : Burst Window Completed
+    DrainingTunnel --> StandbyTunnel : Sessions Closed & Logged

@@ -1,0 +1,5 @@
+flowchart LR
+    Ev["scripts/collect_evidence.py"] --> Val["run_validate"]
+    Val --> Comp["compile_overlay_artifacts"]
+    Comp --> Test["unittest"]
+    Test --> Out["evidence/latest-overlay-run.json"]

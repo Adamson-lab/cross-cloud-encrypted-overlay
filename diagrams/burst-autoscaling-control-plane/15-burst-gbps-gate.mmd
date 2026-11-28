@@ -1,0 +1,4 @@
+flowchart LR
+    GBPS["measured_burst_gbps"] --> Gate{"GE target_burst_gbps?"}
+    Gate -->|Yes| Pass["Burst SLA Met"]
+    Gate -->|No| Fail["Burst SLA Violated"]

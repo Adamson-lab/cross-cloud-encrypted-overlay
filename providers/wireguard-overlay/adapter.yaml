@@ -1,0 +1,4 @@
+provider_id: wireguard-overlay
+overlay_engine: WIREGUARD_NOISE_IK_CHACHA20_BURST_MESH
+default_overhead_bytes: 80
+enforces_quorum: true

@@ -1,0 +1,7 @@
+flowchart TB
+    Specs["12 overlays/*.yaml Specs"] --> Val["overlayctl.cli validate"]
+    Val --> Eval["MTU, Burst Gbps, RTT, Rekey & Replay Engine"]
+    Eval --> Comp["overlayctl.cli compile"]
+    Comp --> JSON["Provider JSONs"]
+    Comp --> CSV["CSV Matrix & JUnit XML"]
+    Comp --> TXT["Summary TXT & SHA-256 Ledger"]

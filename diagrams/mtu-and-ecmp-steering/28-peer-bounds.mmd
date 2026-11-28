@@ -1,0 +1,4 @@
+flowchart LR
+    P["peer_count"] --> Bounds{"2 <= n <= 32?"}
+    Bounds -->|Yes| Ok["Valid Peer Count"]
+    Bounds -->|No| Err["Reject Count"]

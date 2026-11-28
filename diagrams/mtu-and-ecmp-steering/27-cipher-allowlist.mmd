@@ -1,0 +1,4 @@
+flowchart LR
+    C["cipher_suite"] --> Set{"CHACHA20 / AES_256_GCM / AES_128_GCM / NOISE_IK?"}
+    Set -->|Yes| Allow["Approved Cipher"]
+    Set -->|No| Deny["Reject Cipher"]

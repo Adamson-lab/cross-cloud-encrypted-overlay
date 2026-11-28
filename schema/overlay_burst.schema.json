@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Declarative Cross-Cloud Encrypted Overlay Burst Specification",
+  "type": "object",
+  "required": [
+    "overlay_id",
+    "provider",
+    "environment",
+    "cipher_suite",
+    "source_cloud_region",
+    "target_cloud_region",
+    "peer_count",
+    "quorum_peers_online",
+    "physical_mtu",
+    "encap_overhead_bytes",
+    "target_burst_gbps",
+    "measured_burst_gbps",
+    "max_rtt_ms",
+    "measured_rtt_ms",
+    "rekey_interval_sec",
+    "max_rekey_interval_sec",
+    "replay_window_size",
+    "min_replay_window_size",
+    "key_rotation_healthy",
+    "anti_replay_healthy",
+    "owner_team"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "overlay_id": { "type": "string", "minLength": 4, "maxLength": 64 },
+    "provider": {
+      "enum": [
+        "wireguard-overlay",
+        "ipsec-esp-tunnel",
+        "hybrid-burst-fabric",
+        "key-rotation-quorum"
+      ]
+    },
+    "environment": { "enum": ["prod", "staging", "dev", "burst-pool", "dr-failover"] },
+    "cipher_suite": {
+      "enum": ["CHACHA20_POLY1305", "AES_256_GCM_256", "AES_128_GCM_128", "NOISE_IK_CHACHA20"]
+    },
+    "source_cloud_region": { "type": "string", "minLength": 3, "maxLength": 64 },
+    "target_cloud_region": { "type": "string", "minLength": 3, "maxLength": 64 },
+    "peer_count": { "type": "integer", "minimum": 2, "maximum": 32 },
+    "quorum_peers_online": { "type": "integer", "minimum": 1, "maximum": 32 },
+    "physical_mtu": { "type": "integer", "minimum": 1280, "maximum": 9001 },
+    "encap_overhead_bytes": { "type": "integer", "minimum": 20, "maximum": 256 },
+    "target_burst_gbps": { "type": "number", "minimum": 0.1, "maximum": 1000.0 },
+    "measured_burst_gbps": { "type": "number", "minimum": 0.0, "maximum": 1000.0 },
+    "max_rtt_ms": { "type": "number", "minimum": 0.1, "maximum": 5000.0 },
+    "measured_rtt_ms": { "type": "number", "minimum": 0.0, "maximum": 5000.0 },
+    "rekey_interval_sec": { "type": "integer", "minimum": 10, "maximum": 86400 },
+    "max_rekey_interval_sec": { "type": "integer", "minimum": 10, "maximum": 86400 },
+    "replay_window_size": { "type": "integer", "minimum": 0, "maximum": 1048576 },
+    "min_replay_window_size": { "type": "integer", "minimum": 64, "maximum": 1048576 },
+    "key_rotation_healthy": { "type": "boolean" },
+    "anti_replay_healthy": { "type": "boolean" },
+    "owner_team": { "type": "string", "minLength": 2, "maxLength": 64 }
+  }
+}

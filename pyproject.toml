@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "overlayctl"
+version = "2.0.0"
+description = "Cross-cloud encrypted overlay (WireGuard/IPsec) for bursts: declarative tunnel & burst specs, MTU/burst/RTT/rekey/replay/quorum SLA gating, JUnit/CSV/JSON/TXT reports, and SHA-256 audit ledger"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+overlayctl = "overlayctl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

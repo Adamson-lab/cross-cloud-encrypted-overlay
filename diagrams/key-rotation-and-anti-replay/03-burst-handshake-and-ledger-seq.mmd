@@ -1,0 +1,12 @@
+sequenceDiagram
+    autonumber
+    participant Burst as Burst Orchestrator
+    participant Gate as MTU & Quorum Validator
+    participant Tunnel as WireGuard / IPsec Mesh
+    participant Ledger as SHA-256 Audit Ledger
+
+    Burst->>Gate: Submit overlay burst YAML spec
+    Gate-->>Burst: Verify MTU, Gbps, RTT, rekey & replay
+    Burst->>Tunnel: Provision burst peers & session keys
+    Tunnel-->>Burst: Report measured Gbps & RTT
+    Burst->>Ledger: Append canonical SHA-256 chain entry

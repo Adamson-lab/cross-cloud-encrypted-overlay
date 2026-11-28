@@ -1,0 +1,4 @@
+provider_id: hybrid-burst-fabric
+overlay_engine: MULTI_CLOUD_BURST_AUTOSCALER_FABRIC
+default_overhead_bytes: 80
+enforces_quorum: true

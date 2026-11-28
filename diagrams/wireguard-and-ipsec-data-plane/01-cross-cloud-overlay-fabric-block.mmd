@@ -1,0 +1,19 @@
+block-beta
+  columns 3
+  block:SRC_CLOUD["Source Cloud Peers"]:1
+    WG_SRC["WireGuard UDP 51820\nChaCha20-Poly1305"]
+    IPS_SRC["IPsec ESP UDP 4500\nAES-256-GCM"]
+  end
+  block:OVERLAY_CORE["Encrypted Burst Engine"]:1
+    MTU_GATE["Effective MTU >= 1360B\n& Burst Gbps Gate"]
+    LEDGER["SHA-256 Audit Ledger\nTamper-Evident Chain"]
+  end
+  block:DST_CLOUD["Burst Target Peers"]:1
+    WG_DST["WireGuard Peer Ring\n120s Session Rekey"]
+    IPS_DST["IPsec HA Gateway\nAnti-Replay Window"]
+  end
+  WG_SRC --> MTU_GATE
+  IPS_SRC --> MTU_GATE
+  MTU_GATE --> LEDGER
+  LEDGER --> WG_DST
+  LEDGER --> IPS_DST

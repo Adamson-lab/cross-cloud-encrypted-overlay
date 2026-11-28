@@ -1,0 +1,20 @@
+{
+  "allowed_providers": [
+    "wireguard-overlay",
+    "ipsec-esp-tunnel",
+    "hybrid-burst-fabric",
+    "key-rotation-quorum"
+  ],
+  "allowed_ciphers": [
+    "CHACHA20_POLY1305",
+    "AES_256_GCM_256",
+    "AES_128_GCM_128",
+    "NOISE_IK_CHACHA20"
+  ],
+  "allowed_environments": ["prod", "staging", "dev", "burst-pool", "dr-failover"],
+  "min_peer_count": 2,
+  "max_peer_count": 32,
+  "min_effective_mtu": 1360,
+  "max_rekey_seconds": 3600,
+  "min_replay_window": 64
+}

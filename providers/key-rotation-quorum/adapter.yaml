@@ -1,0 +1,4 @@
+provider_id: key-rotation-quorum
+overlay_engine: EPHEMERAL_KEY_ROTATION_AND_REPLAY_GUARD
+default_overhead_bytes: 80
+enforces_quorum: true

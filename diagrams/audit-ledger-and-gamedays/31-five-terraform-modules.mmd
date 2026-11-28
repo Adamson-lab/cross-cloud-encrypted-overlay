@@ -1,0 +1,6 @@
+flowchart TB
+    M1["wireguard-peer-mesh"] --> Stack["cross-cloud-burst-overlay-suite"]
+    M2["ipsec-ha-gateway"] --> Stack
+    M3["burst-capacity-controller"] --> Stack
+    M4["key-rotation-vault"] --> Stack
+    M5["overlay-evidence-sink"] --> Stack

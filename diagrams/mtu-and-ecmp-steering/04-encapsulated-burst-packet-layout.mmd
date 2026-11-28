@@ -1,0 +1,6 @@
+packet-beta
+    0-15: "Outer UDP Source Port"
+    16-31: "Outer UDP Dest Port (51820 / 4500)"
+    32-63: "WireGuard Receiver Index / ESP SPI"
+    64-95: "Nonce Counter / Anti-Replay Seq"
+    96-127: "Encrypted Burst Payload + Auth Tag"

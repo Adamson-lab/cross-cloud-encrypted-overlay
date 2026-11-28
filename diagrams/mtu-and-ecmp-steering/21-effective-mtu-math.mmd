@@ -1,0 +1,3 @@
+flowchart LR
+    PMTU["physical_mtu"] --> Sub["Minus encap_overhead_bytes"]
+    Sub --> Eff["effective_mtu >= 1360B"]

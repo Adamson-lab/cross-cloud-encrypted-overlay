@@ -1,0 +1,4 @@
+flowchart LR
+    RK["rekey_interval_sec"] --> Gate{"LE max_rekey_interval_sec?"}
+    Gate -->|Yes| Pass["Rekey SLA Met"]
+    Gate -->|No| Fail["Rekey SLA Violated"]

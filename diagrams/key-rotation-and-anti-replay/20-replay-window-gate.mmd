@@ -1,0 +1,4 @@
+flowchart LR
+    RW["replay_window_size"] --> Gate{"GE min_replay_window_size?"}
+    Gate -->|Yes| Pass["Replay Window Met"]
+    Gate -->|No| Fail["Replay Window Too Small"]

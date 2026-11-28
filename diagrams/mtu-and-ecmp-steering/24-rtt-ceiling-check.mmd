@@ -1,0 +1,4 @@
+flowchart LR
+    RTT["measured_rtt_ms"] --> Gate{"LE max_rtt_ms?"}
+    Gate -->|Yes| Pass["RTT SLA Met"]
+    Gate -->|No| Fail["RTT SLA Violated"]

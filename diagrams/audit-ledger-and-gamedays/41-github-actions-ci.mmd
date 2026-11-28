@@ -1,0 +1,5 @@
+flowchart LR
+    Push["Push / PR"] --> Doc["doctor.py"]
+    Doc --> Val["overlayctl validate"]
+    Val --> Comp["overlayctl compile"]
+    Comp --> Test["unittest discover"]

@@ -1,0 +1,4 @@
+flowchart TB
+    Res["OverlayBurstResult"] --> T1["critical_burst_overlay / nonprod_burst_overlay"]
+    Res --> T2["jumbo_safe_mtu_1420plus / constrained_mtu_sub1420"]
+    Res --> T3["crypto_rekey_replay_verified / burst_mtu_rtt_compliant"]
